@@ -1,0 +1,404 @@
+2025-12-25 23:23:01,293 - Starting BJTU Economics Faculty scraping...
+2025-12-25 23:23:12,268 - Found 538 potential faculty links
+2025-12-25 23:23:12,268 - [1/100] Checking: SUN Shouguang
+2025-12-25 23:23:42,447 - Failed to fetch http://mece1.bjtu.edu.cn/otherweb/EnglishVer/Faculty/Lists/4-2-sunshouguang.html: HTTPConnectionPool(host='mece1.bjtu.edu.cn', port=80): Max retries exceeded with url: /otherweb/EnglishVer/Faculty/Lists/4-2-sunshouguang.html (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x109cbd6a0>, 'Connection to mece1.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:23:42,447 - [2/100] Checking: LU Yiping
+2025-12-25 23:24:12,453 - Failed to fetch http://mece1.bjtu.edu.cn/otherweb/EnglishVer/Faculty/Lists/1-13-luyiping.html: HTTPConnectionPool(host='mece1.bjtu.edu.cn', port=80): Max retries exceeded with url: /otherweb/EnglishVer/Faculty/Lists/1-13-luyiping.html (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x109ccf9d0>, 'Connection to mece1.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:24:12,454 - [3/100] Checking: HUA Guowei
+2025-12-25 23:24:13,934 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9263.htm: 404 Client Error: Not Found for url: http://en.sem.bjtu.edu.cn/faculty/ft/9263.htm
+2025-12-25 23:24:13,935 - [4/100] Checking: HAO Liangliang
+2025-12-25 23:24:14,604 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=5&tid=231: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=5&tid=231
+2025-12-25 23:24:14,605 - [5/100] Checking: TONG Yibin
+2025-12-25 23:24:15,056 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=15&tid=102: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=15&tid=102
+2025-12-25 23:24:15,057 - [6/100] Checking: MA Zhiming
+2025-12-25 23:24:17,167 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/Academician/11905.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:24:17,167 - [7/100] Checking: LIU Bo
+2025-12-25 23:24:17,666 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/phdsupervisor/12015.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:24:17,666 - [8/100] Checking: DU  Jia
+2025-12-25 23:24:18,117 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9228.htm: 404 Client Error: Not Found for url: http://en.sem.bjtu.edu.cn/faculty/ft/9228.htm
+2025-12-25 23:24:18,118 - [9/100] Checking: LI Size
+2025-12-25 23:24:18,566 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/phdsupervisor/12471.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:24:18,566 - [10/100] Checking: FENG Guochen
+2025-12-25 23:24:19,012 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/Lecturer/12392.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:24:19,012 - [11/100] Checking: ZHANG Xin
+2025-12-25 23:24:49,016 - Failed to fetch http://mece1.bjtu.edu.cn/otherweb/EnglishVer/Faculty/Lists/3-1-zhangxin.html: HTTPConnectionPool(host='mece1.bjtu.edu.cn', port=80): Max retries exceeded with url: /otherweb/EnglishVer/Faculty/Lists/3-1-zhangxin.html (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x109c97f00>, 'Connection to mece1.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:24:49,017 - [12/100] Checking: YU Yongguang
+2025-12-25 23:24:49,492 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/phdsupervisor/12016.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:24:49,493 - [13/100] Checking: ZHANG Keming
+2025-12-25 23:24:50,012 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9273.htm: 404 Client Error: Not Found for url: http://en.sem.bjtu.edu.cn/faculty/ft/9273.htm
+2025-12-25 23:24:50,012 - [14/100] Checking: YANG Xu
+2025-12-25 23:24:50,516 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9204.htm: 404 Client Error: Not Found for url: http://en.sem.bjtu.edu.cn/faculty/ft/9204.htm
+2025-12-25 23:24:50,517 - [15/100] Checking: WU Fa'En
+2025-12-25 23:24:50,991 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/11916.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:24:50,992 - [16/100] Checking: SONG Shouxin
+2025-12-25 23:24:51,450 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=10&tid=6: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=10&tid=6
+2025-12-25 23:24:51,451 - [17/100] Checking: WANG Wei
+2025-12-25 23:24:51,910 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=5&tid=23: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=5&tid=23
+2025-12-25 23:24:51,911 - [18/100] Checking: LV Yanwu
+2025-12-25 23:24:52,342 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/phdsupervisor/11996.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:24:52,342 - [19/100] Checking: YIN Ping
+2025-12-25 23:24:53,807 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9300.htm: 404 Client Error: Not Found for url: http://en.sem.bjtu.edu.cn/faculty/ft/9300.htm
+2025-12-25 23:24:53,807 - [20/100] Checking: JING Long
+2025-12-25 23:24:54,216 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=15&tid=193: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=15&tid=193
+2025-12-25 23:24:54,217 - [21/100] Checking: TANG Fangcheng
+2025-12-25 23:24:54,693 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9141.htm: 404 Client Error: Not Found for url: http://en.sem.bjtu.edu.cn/faculty/ft/9141.htm
+2025-12-25 23:24:54,694 - [22/100] Checking: GAO Hongyan
+2025-12-25 23:24:55,152 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9143.htm: 404 Client Error: Not Found for url: http://en.sem.bjtu.edu.cn/faculty/ft/9143.htm
+2025-12-25 23:24:55,152 - [23/100] Checking: LIANG Chunjun
+2025-12-25 23:24:55,622 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/11961.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:24:55,622 - [24/100] Checking: GUAN Yu
+2025-12-25 23:24:56,061 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=11&tid=81: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=11&tid=81
+2025-12-25 23:24:56,061 - [25/100] Checking: TENG Yongping
+2025-12-25 23:24:56,551 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/11939.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:24:56,551 - [26/100] Checking: WANG Chenchen
+2025-12-25 23:24:56,992 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=6&tid=191: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=6&tid=191
+2025-12-25 23:24:56,992 - [27/100] Checking: SHAO Liping
+2025-12-25 23:24:57,956 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9245.htm: 404 Client Error: Not Found for url: http://en.sem.bjtu.edu.cn/faculty/ft/9245.htm
+2025-12-25 23:24:57,956 - [28/100] Checking: ZHANG Mingyu
+2025-12-25 23:24:58,461 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9151.htm: 404 Client Error: Not Found for url: http://en.sem.bjtu.edu.cn/faculty/ft/9151.htm
+2025-12-25 23:24:58,462 - [29/100] Checking: ZHENG Yi
+2025-12-25 23:24:58,912 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/phdsupervisor/11976.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:24:58,913 - [30/100] Checking: LI Minshan
+2025-12-25 23:24:59,378 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/12502.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:24:59,378 - [31/100] Checking: WANG Xutong
+2025-12-25 23:24:59,864 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9206.htm: 404 Client Error: Not Found for url: http://en.sem.bjtu.edu.cn/faculty/ft/9206.htm
+2025-12-25 23:24:59,865 - [32/100] Checking: SUN Hu
+2025-12-25 23:25:00,331 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=6&tid=61: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=6&tid=61
+2025-12-25 23:25:00,331 - [33/100] Checking: LIU Tianshan
+2025-12-25 23:25:00,813 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9199.htm: 404 Client Error: Not Found for url: http://en.sem.bjtu.edu.cn/faculty/ft/9199.htm
+2025-12-25 23:25:00,813 - [34/100] Checking: WU Yudu
+2025-12-25 23:25:01,256 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9211.htm: 404 Client Error: Not Found for url: http://en.sem.bjtu.edu.cn/faculty/ft/9211.htm
+2025-12-25 23:25:01,256 - [35/100] Checking: FAN Yu
+2025-12-25 23:25:01,700 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=2&tid=3: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=2&tid=3
+2025-12-25 23:25:01,700 - [36/100] Checking: LI Yan
+2025-12-25 23:25:02,165 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=6&tid=205: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=6&tid=205
+2025-12-25 23:25:02,165 - [37/100] Checking: HUO Cuifeng
+2025-12-25 23:25:02,684 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9224.htm: 404 Client Error: Not Found for url: http://en.sem.bjtu.edu.cn/faculty/ft/9224.htm
+2025-12-25 23:25:02,684 - [38/100] Checking: LI Jihong
+2025-12-25 23:25:03,119 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=11&tid=60: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=11&tid=60
+2025-12-25 23:25:03,119 - [39/100] Checking: WANG Bobo
+2025-12-25 23:25:04,576 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/11937.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:25:04,577 - [40/100] Checking: ZHANG Jianping
+2025-12-25 23:25:05,016 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9298.htm: 404 Client Error: Not Found for url: http://en.sem.bjtu.edu.cn/faculty/ft/9298.htm
+2025-12-25 23:25:05,016 - [41/100] Checking: HE Jinsheng
+2025-12-25 23:25:05,472 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/phdsupervisor/11979.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:25:05,472 - [42/100] Checking: LI Jinjing
+2025-12-25 23:25:05,942 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9188.htm: 404 Client Error: Not Found for url: http://en.sem.bjtu.edu.cn/faculty/ft/9188.htm
+2025-12-25 23:25:05,942 - [43/100] Checking: YANG Li-xin
+2025-12-25 23:25:35,946 - Failed to fetch http://mece1.bjtu.edu.cn/otherweb/EnglishVer/Faculty/Lists/3-3-yanglixin.html: HTTPConnectionPool(host='mece1.bjtu.edu.cn', port=80): Max retries exceeded with url: /otherweb/EnglishVer/Faculty/Lists/3-3-yanglixin.html (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10abad260>, 'Connection to mece1.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:25:35,946 - [44/100] Checking: QIN Fang
+2025-12-25 23:25:36,413 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=5&tid=52: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=5&tid=52
+2025-12-25 23:25:36,414 - [45/100] Checking: WEI Guoguang
+2025-12-25 23:25:36,885 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/Lecturer/12381.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:25:36,885 - [46/100] Checking: ZHONG Bo
+2025-12-25 23:25:37,349 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/Lecturer/12389.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:25:37,349 - [47/100] Checking: CHEN Meiqian
+2025-12-25 23:26:07,354 - Failed to fetch http://mece1.bjtu.edu.cn/otherweb/EnglishVer/Faculty/Lists/3-5-chenmeiqian.html: HTTPConnectionPool(host='mece1.bjtu.edu.cn', port=80): Max retries exceeded with url: /otherweb/EnglishVer/Faculty/Lists/3-5-chenmeiqian.html (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x109c96cf0>, 'Connection to mece1.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:26:07,355 - [48/100] Checking: HAO Ruixiang
+2025-12-25 23:26:07,830 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=6&tid=182: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=6&tid=182
+2025-12-25 23:26:07,830 - [49/100] Checking: ZHANG Jing
+2025-12-25 23:26:08,339 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9270.htm: 404 Client Error: Not Found for url: http://en.sem.bjtu.edu.cn/faculty/ft/9270.htm
+2025-12-25 23:26:08,339 - [50/100] Checking: YANG Chunhe
+2025-12-25 23:26:08,778 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/12507.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:26:08,780 - [51/100] Checking: LI Zhi
+2025-12-25 23:26:09,217 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/Lecturer/12417.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:26:09,217 - [52/100] Checking: HUANG Zongyuan
+2025-12-25 23:26:09,747 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9175.htm: 404 Client Error: Not Found for url: http://en.sem.bjtu.edu.cn/faculty/ft/9175.htm
+2025-12-25 23:26:09,748 - [53/100] Checking: LI Qingli
+2025-12-25 23:26:10,207 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9215.htm: 404 Client Error: Not Found for url: http://en.sem.bjtu.edu.cn/faculty/ft/9215.htm
+2025-12-25 23:26:10,208 - [54/100] Checking: ZHENG Qionglin
+2025-12-25 23:26:10,700 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=6&tid=7: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=6&tid=7
+2025-12-25 23:26:10,701 - [55/100] Checking: LU Yanxia
+2025-12-25 23:26:11,153 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=3&tid=115: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=3&tid=115
+2025-12-25 23:26:11,153 - [56/100] Checking: XU Xurong
+2025-12-25 23:26:11,608 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/Academician/11906.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:26:11,608 - [57/100] Checking: REN Liwei
+2025-12-25 23:26:12,067 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/11923.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:26:12,068 - [58/100] Checking: WU Hu
+2025-12-25 23:26:12,515 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/Lecturer/12386.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:26:12,515 - [59/100] Checking: YI Hua
+2025-12-25 23:26:13,029 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9267.htm: 404 Client Error: Not Found for url: http://en.sem.bjtu.edu.cn/faculty/ft/9267.htm
+2025-12-25 23:26:13,029 - [60/100] Checking: LUO Guomin
+2025-12-25 23:26:13,492 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=5&tid=245: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=5&tid=245
+2025-12-25 23:26:13,492 - [61/100] Checking: CHA Jianzhong
+2025-12-25 23:26:43,496 - Failed to fetch http://mece1.bjtu.edu.cn/otherweb/EnglishVer/Faculty/Lists/1-1-zhajianzhong.html: HTTPConnectionPool(host='mece1.bjtu.edu.cn', port=80): Max retries exceeded with url: /otherweb/EnglishVer/Faculty/Lists/1-1-zhajianzhong.html (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x109c979b0>, 'Connection to mece1.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:26:43,497 - [62/100] Checking: SHI Meixia
+2025-12-25 23:26:43,971 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9293.htm: 404 Client Error: Not Found for url: http://en.sem.bjtu.edu.cn/faculty/ft/9293.htm
+2025-12-25 23:26:43,971 - [63/100] Checking: HUANG Qinhe
+2025-12-25 23:26:44,434 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=15&tid=113: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=15&tid=113
+2025-12-25 23:26:44,434 - [64/100] Checking: LI Cuiwei
+2025-12-25 23:27:14,433 - Failed to fetch http://mece1.bjtu.edu.cn/otherweb/EnglishVer/Faculty/Lists/5-9-licuiwei.html: HTTPConnectionPool(host='mece1.bjtu.edu.cn', port=80): Max retries exceeded with url: /otherweb/EnglishVer/Faculty/Lists/5-9-licuiwei.html (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x109c97680>, 'Connection to mece1.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:27:14,433 - [65/100] Checking: TONG Bisha
+2025-12-25 23:27:15,119 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9296.htm: 404 Client Error: Not Found for url: http://en.sem.bjtu.edu.cn/faculty/ft/9296.htm
+2025-12-25 23:27:15,120 - [66/100] Checking: ZHANG Shangli
+2025-12-25 23:27:15,657 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/phdsupervisor/12474.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:27:15,657 - [67/100] Checking: JIN Guangri
+2025-12-25 23:27:16,100 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/phdsupervisor/11998.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:27:16,100 - [68/100] Checking: ZHAO Hong'E
+2025-12-25 23:27:17,231 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/11933.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:27:17,231 - [69/100] Checking: GONG Manqi
+2025-12-25 23:27:17,693 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/12493.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:27:17,693 - [70/100] Checking: LI Chuanqi
+2025-12-25 23:27:18,805 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/12494.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:27:18,805 - [71/100] Checking: LI Xuemei
+2025-12-25 23:27:19,325 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9205.htm: 404 Client Error: Not Found for url: http://en.sem.bjtu.edu.cn/faculty/ft/9205.htm
+2025-12-25 23:27:19,326 - [72/100] Checking: MIAO Keying
+2025-12-25 23:27:19,750 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/12495.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:27:19,750 - [73/100] Checking: SUN Hejie
+2025-12-25 23:27:20,727 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9113.htm: 404 Client Error: Not Found for url: http://en.sem.bjtu.edu.cn/faculty/ft/9113.htm
+2025-12-25 23:27:20,728 - [74/100] Checking: ZHANG Ying
+2025-12-25 23:27:21,175 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/11965.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:27:21,175 - [75/100] Checking: SUN Min
+2025-12-25 23:27:21,661 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9123.htm: 404 Client Error: Not Found for url: http://en.sem.bjtu.edu.cn/faculty/ft/9123.htm
+2025-12-25 23:27:21,662 - [76/100] Checking: DUAN Wubiao
+2025-12-25 23:27:22,116 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/phdsupervisor/12014.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:27:22,116 - [77/100] Checking: LI Yunbai
+2025-12-25 23:27:22,593 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/11945.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:27:22,593 - [78/100] Checking: ZHANG Fujun
+2025-12-25 23:27:23,063 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/phdsupervisor/11991.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:27:23,063 - [79/100] Checking: QIN Qiuli
+2025-12-25 23:27:23,564 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9246.htm: 404 Client Error: Not Found for url: http://en.sem.bjtu.edu.cn/faculty/ft/9246.htm
+2025-12-25 23:27:23,564 - [80/100] Checking: LU Xiaochun
+2025-12-25 23:27:24,161 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9281.htm: 404 Client Error: Not Found for url: http://en.sem.bjtu.edu.cn/faculty/ft/9281.htm
+2025-12-25 23:27:24,162 - [81/100] Checking: GUO Jingjuan
+2025-12-25 23:27:26,395 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9214.htm: 404 Client Error: Not Found for url: http://en.sem.bjtu.edu.cn/faculty/ft/9214.htm
+2025-12-25 23:27:26,395 - [82/100] Checking: CUI Yongmei
+2025-12-25 23:27:26,857 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9134.htm: 404 Client Error: Not Found for url: http://en.sem.bjtu.edu.cn/faculty/ft/9134.htm
+2025-12-25 23:27:26,858 - [83/100] Checking: WANG Xindi
+2025-12-25 23:27:27,349 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9252.htm: 404 Client Error: Not Found for url: http://en.sem.bjtu.edu.cn/faculty/ft/9252.htm
+2025-12-25 23:27:27,350 - [84/100] Checking: LIU Ruifang
+2025-12-25 23:27:27,807 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=2&tid=131: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=2&tid=131
+2025-12-25 23:27:27,807 - [85/100] Checking: QIU Ruichang
+2025-12-25 23:27:28,261 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=4&tid=86: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=4&tid=86
+2025-12-25 23:27:28,261 - [86/100] Checking: WANG Jianqiang
+2025-12-25 23:27:28,673 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=15&tid=154: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=15&tid=154
+2025-12-25 23:27:28,673 - [87/100] Checking: ZHANG Xinghua
+2025-12-25 23:27:29,129 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/Lecturer/12405.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:27:29,129 - [88/100] Checking: LIU Jieping
+2025-12-25 23:27:59,142 - Failed to fetch http://mece1.bjtu.edu.cn/otherweb/EnglishVer/Faculty/Lists/1-21-liujieping.html: HTTPConnectionPool(host='mece1.bjtu.edu.cn', port=80): Max retries exceeded with url: /otherweb/EnglishVer/Faculty/Lists/1-21-liujieping.html (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x109c97790>, 'Connection to mece1.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:27:59,144 - [89/100] Checking: ZHOU Xide
+2025-12-25 23:27:59,605 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=10&tid=2: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=10&tid=2
+2025-12-25 23:27:59,606 - [90/100] Checking: WU Mingli
+2025-12-25 23:28:00,046 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=16&tid=84: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=16&tid=84
+2025-12-25 23:28:00,046 - [91/100] Checking: HAO Rongxia
+2025-12-25 23:28:00,482 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/phdsupervisor/12012.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:28:00,482 - [92/100] Checking: CHENG Xiaoke
+2025-12-25 23:28:00,959 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/12364.htm: 404 Client Error: Not Found for url: http://en.sem.bjtu.edu.cn/faculty/ft/12364.htm
+2025-12-25 23:28:00,960 - [93/100] Checking: QU Gangrong
+2025-12-25 23:28:01,402 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/phdsupervisor/12010.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:28:01,402 - [94/100] Checking: XIU Sanmu
+2025-12-25 23:28:01,845 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=4&tid=94: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=4&tid=94
+2025-12-25 23:28:01,845 - [95/100] Checking: CHEN Dongjun
+2025-12-25 23:28:02,255 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=15&tid=98: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=15&tid=98
+2025-12-25 23:28:02,256 - [96/100] Checking: WANG Yan
+2025-12-25 23:28:02,692 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=4&tid=25: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=4&tid=25
+2025-12-25 23:28:02,692 - [97/100] Checking: LI Jingxin
+2025-12-25 23:28:03,152 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=15&tid=85: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=15&tid=85
+2025-12-25 23:28:03,152 - [98/100] Checking: DENG Zhenbo
+2025-12-25 23:28:03,591 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/phdsupervisor/11982.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:28:03,591 - [99/100] Checking: WANG Yufeng
+2025-12-25 23:28:04,056 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/phdsupervisor/12477.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:28:04,056 - [100/100] Checking: LI Huawei
+2025-12-25 23:28:04,494 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=3&tid=114: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=3&tid=114
+2025-12-25 23:39:56,106 - Starting BJTU Economics Faculty scraping...
+2025-12-25 23:39:59,103 - Found 538 potential faculty links
+2025-12-25 23:39:59,103 - [1/100] Checking: WU Qing
+2025-12-25 23:39:59,541 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/12496.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:39:59,542 - [2/100] Checking: NING Zhi
+2025-12-25 23:40:29,547 - Failed to fetch http://mece1.bjtu.edu.cn/otherweb/EnglishVer/Faculty/Lists/3-2-ningzhi.html: HTTPConnectionPool(host='mece1.bjtu.edu.cn', port=80): Max retries exceeded with url: /otherweb/EnglishVer/Faculty/Lists/3-2-ningzhi.html (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10bc079d0>, 'Connection to mece1.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:40:29,547 - [3/100] Checking: FAN Yu
+2025-12-25 23:40:29,995 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=2&tid=3: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=2&tid=3
+2025-12-25 23:40:29,995 - [4/100] Checking: WANG Shuxiang
+2025-12-25 23:41:00,001 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9156.htm: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: /faculty/ft/9156.htm (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10bc2e190>, 'Connection to en.sem.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:41:00,001 - [5/100] Checking: ZHANG Limei
+2025-12-25 23:41:00,454 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/Lecturer/12401.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:41:00,455 - [6/100] Checking: LIU Sichen
+2025-12-25 23:41:30,460 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9198.htm: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: /faculty/ft/9198.htm (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10caa8b90>, 'Connection to en.sem.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:41:30,460 - [7/100] Checking: WANG Chengyong
+2025-12-25 23:41:30,876 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/11921.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:41:30,876 - [8/100] Checking: GUO Fang
+2025-12-25 23:41:31,285 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=2&tid=46: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=2&tid=46
+2025-12-25 23:41:31,285 - [9/100] Checking: QIN Fang
+2025-12-25 23:41:31,706 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=5&tid=52: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=5&tid=52
+2025-12-25 23:41:31,707 - [10/100] Checking: YU Qin
+2025-12-25 23:41:32,180 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/Lecturer/12387.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:41:32,181 - [11/100] Checking: YAO Jianquan
+2025-12-25 23:41:32,616 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/Academician/11903.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:41:32,616 - [12/100] Checking: SHAO Shuangyun
+2025-12-25 23:41:33,025 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/11941.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:41:33,025 - [13/100] Checking: HUANG Mei
+2025-12-25 23:41:33,418 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=15&tid=12: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=15&tid=12
+2025-12-25 23:41:33,418 - [14/100] Checking: YANG Xu
+2025-12-25 23:42:03,423 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9204.htm: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: /faculty/ft/9204.htm (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10caf0050>, 'Connection to en.sem.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:42:03,424 - [15/100] Checking: ZHANG Lizhong
+2025-12-25 23:42:33,408 - Failed to fetch http://mece1.bjtu.edu.cn/otherweb/EnglishVer/Faculty/Lists/5-17-zhanglizhong.html: HTTPConnectionPool(host='mece1.bjtu.edu.cn', port=80): Max retries exceeded with url: /otherweb/EnglishVer/Faculty/Lists/5-17-zhanglizhong.html (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10caf0270>, 'Connection to mece1.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:42:33,408 - [16/100] Checking: WU Lingming
+2025-12-25 23:42:33,835 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/12500.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:42:33,835 - [17/100] Checking: WANG Xuefeng
+2025-12-25 23:43:03,836 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9302.htm: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: /faculty/ft/9302.htm (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10caf06b0>, 'Connection to en.sem.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:43:03,836 - [18/100] Checking: ZHANG Zhili
+2025-12-25 23:43:33,841 - Failed to fetch http://mece1.bjtu.edu.cn/otherweb/EnglishVer/Faculty/Lists/5-10-zhangzhili.html: HTTPConnectionPool(host='mece1.bjtu.edu.cn', port=80): Max retries exceeded with url: /otherweb/EnglishVer/Faculty/Lists/5-10-zhangzhili.html (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10caf08d0>, 'Connection to mece1.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:43:33,842 - [19/100] Checking: DENG Zhenbo
+2025-12-25 23:43:34,282 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/phdsupervisor/11982.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:43:34,282 - [20/100] Checking: QIU Qi
+2025-12-25 23:44:04,286 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/12372.htm: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: /faculty/ft/12372.htm (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10caf0d10>, 'Connection to en.sem.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:44:04,287 - [21/100] Checking: GONG Xiaoquan
+2025-12-25 23:44:34,292 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9251.htm: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: /faculty/ft/9251.htm (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10caf0f30>, 'Connection to en.sem.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:44:34,292 - [22/100] Checking: CHEN Keshan
+2025-12-25 23:45:04,297 - Failed to fetch http://mece1.bjtu.edu.cn/otherweb/EnglishVer/Faculty/Lists/2-3-chenkeshan.html: HTTPConnectionPool(host='mece1.bjtu.edu.cn', port=80): Max retries exceeded with url: /otherweb/EnglishVer/Faculty/Lists/2-3-chenkeshan.html (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10caf1150>, 'Connection to mece1.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:45:04,297 - [23/100] Checking: WU Zhongqing
+2025-12-25 23:45:04,725 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/phdsupervisor/11999.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:45:04,725 - [24/100] Checking: QIU Xiaodong
+2025-12-25 23:45:34,730 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9162.htm: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: /faculty/ft/9162.htm (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10bbcff00>, 'Connection to en.sem.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:45:34,731 - [25/100] Checking: TENG Feng
+2025-12-25 23:45:35,145 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/Elitist/11838.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:45:35,145 - [26/100] Checking: FU Shaochuan
+2025-12-25 23:46:05,150 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9275.htm: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: /faculty/ft/9275.htm (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10bbcead0>, 'Connection to en.sem.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:46:05,151 - [27/100] Checking: KE Xinsheng
+2025-12-25 23:46:35,156 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9253.htm: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: /faculty/ft/9253.htm (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10bbcef10>, 'Connection to en.sem.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:46:35,156 - [28/100] Checking: LI Menggang
+2025-12-25 23:47:05,161 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9194.htm: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: /faculty/ft/9194.htm (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10bbcf020>, 'Connection to en.sem.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:47:05,161 - [29/100] Checking: ZHOU Xide
+2025-12-25 23:47:05,611 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=10&tid=2: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=10&tid=2
+2025-12-25 23:47:05,611 - [30/100] Checking: LIN Fei
+2025-12-25 23:47:06,050 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=6&tid=142: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=6&tid=142
+2025-12-25 23:47:06,051 - [31/100] Checking: HONG Tao
+2025-12-25 23:47:06,523 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/Academician/11907.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:47:06,524 - [32/100] Checking: SONG Shouxin
+2025-12-25 23:47:06,995 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=10&tid=6: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=10&tid=6
+2025-12-25 23:47:06,996 - [33/100] Checking: TANG Yupeng
+2025-12-25 23:47:07,465 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=11&tid=97: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=11&tid=97
+2025-12-25 23:47:07,465 - [34/100] Checking: ZHENG Yanpeng
+2025-12-25 23:47:07,893 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/11964.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:47:07,894 - [35/100] Checking: WANG Ruifeng
+2025-12-25 23:47:08,347 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/11936.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:47:08,347 - [36/100] Checking: MA Yutao
+2025-12-25 23:47:08,785 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/Lecturer/12413.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:47:08,785 - [37/100] Checking: LI Jingxin
+2025-12-25 23:47:09,231 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=15&tid=85: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=15&tid=85
+2025-12-25 23:47:09,231 - [38/100] Checking: School of Economics and Management
+2025-12-25 23:47:39,235 - Failed to fetch http://en.sem.bjtu.edu.cn/: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10caf1150>, 'Connection to en.sem.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:47:39,236 - [39/100] Checking: ZHENG Qionglin
+2025-12-25 23:47:39,632 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=6&tid=7: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=6&tid=7
+2025-12-25 23:47:39,633 - [40/100] Checking: TIAN Tian
+2025-12-25 23:47:40,070 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/Lecturer/12421.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:47:40,070 - [41/100] Checking: FU Ming
+2025-12-25 23:47:40,496 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/11962.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:47:40,496 - [42/100] Checking: GAO Hongyan
+2025-12-25 23:48:10,501 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9143.htm: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: /faculty/ft/9143.htm (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10caf0e20>, 'Connection to en.sem.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:48:10,501 - [43/100] Checking: WANG Qiuyuan
+2025-12-25 23:48:11,034 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/12503.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:48:11,035 - [44/100] Checking: ZHAO Hongmin
+2025-12-25 23:48:11,468 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/12522.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:48:11,468 - [45/100] Checking: WU Hu
+2025-12-25 23:48:11,916 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/Lecturer/12386.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:48:11,917 - [46/100] Checking: DUAN Wubiao
+2025-12-25 23:48:12,343 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/phdsupervisor/12014.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:48:12,344 - [47/100] Checking: XU  Zheng
+2025-12-25 23:48:12,753 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/phdsupervisor/11986.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:48:12,754 - [48/100] Checking: YUAN Lunqu
+2025-12-25 23:48:42,758 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9292.htm: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: /faculty/ft/9292.htm (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10bbcf680>, 'Connection to en.sem.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:48:42,758 - [49/100] Checking: LIU Yuanfu
+2025-12-25 23:49:12,762 - Failed to fetch http://mece1.bjtu.edu.cn/otherweb/EnglishVer/Faculty/Lists/5-7-liuyuanfu.html: HTTPConnectionPool(host='mece1.bjtu.edu.cn', port=80): Max retries exceeded with url: /otherweb/EnglishVer/Faculty/Lists/5-7-liuyuanfu.html (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10bbcf790>, 'Connection to mece1.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:49:12,763 - [50/100] Checking: FENG Lirong
+2025-12-25 23:49:13,260 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/Lecturer/12388.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:49:13,260 - [51/100] Checking: ZHOU Huiyu
+2025-12-25 23:49:13,815 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=5&tid=13: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=5&tid=13
+2025-12-25 23:49:13,815 - [52/100] Checking: QU Gangrong
+2025-12-25 23:49:14,268 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/phdsupervisor/12010.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:49:14,268 - [53/100] Checking: YIN Changling
+2025-12-25 23:49:44,272 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9222.htm: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: /faculty/ft/9222.htm (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10bbcf240>, 'Connection to en.sem.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:49:44,273 - [54/100] Checking: ZHOU Jinxin
+2025-12-25 23:49:44,687 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/11909.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:49:44,687 - [55/100] Checking: ZHANG Lili
+2025-12-25 23:50:14,691 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9231.htm: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: /faculty/ft/9231.htm (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10bbcfac0>, 'Connection to en.sem.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:50:14,692 - [56/100] Checking: TANG Fangcheng
+2025-12-25 23:50:44,697 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9141.htm: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: /faculty/ft/9141.htm (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10caf05a0>, 'Connection to en.sem.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:50:44,698 - [57/100] Checking: FU Yuanhui
+2025-12-25 23:50:45,294 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/12510.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:50:45,295 - [58/100] Checking: WANG Qiang
+2025-12-25 23:50:45,746 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=11&tid=112: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=11&tid=112
+2025-12-25 23:50:45,746 - [59/100] Checking: TANG Ying
+2025-12-25 23:50:46,243 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/11940.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:50:46,243 - [60/100] Checking: LI Jing
+2025-12-25 23:51:16,249 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/12368.htm: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: /faculty/ft/12368.htm (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10caf0af0>, 'Connection to en.sem.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:51:16,249 - [61/100] Checking: HAO Ruixiang
+2025-12-25 23:51:16,745 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=6&tid=182: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=6&tid=182
+2025-12-25 23:51:16,745 - [62/100] Checking: LIANG Sheng
+2025-12-25 23:51:17,194 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/Lecturer/12410.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:51:17,195 - [63/100] Checking: LIU Xiaojun
+2025-12-25 23:51:17,637 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/11960.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:51:17,637 - [64/100] Checking: DENG Xiaoqin
+2025-12-25 23:51:18,125 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/12499.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:51:18,125 - [65/100] Checking: GONG Minming
+2025-12-25 23:51:18,550 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=15&tid=208: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=15&tid=208
+2025-12-25 23:51:18,551 - [66/100] Checking: CHEN Meiqian
+2025-12-25 23:51:48,555 - Failed to fetch http://mece1.bjtu.edu.cn/otherweb/EnglishVer/Faculty/Lists/3-5-chenmeiqian.html: HTTPConnectionPool(host='mece1.bjtu.edu.cn', port=80): Max retries exceeded with url: /otherweb/EnglishVer/Faculty/Lists/3-5-chenmeiqian.html (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10bbcfac0>, 'Connection to mece1.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:51:48,555 - [67/100] Checking: JIN Xinmin
+2025-12-25 23:51:48,993 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=15&tid=29: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=15&tid=29
+2025-12-25 23:51:48,993 - [68/100] Checking: LIU Dehong
+2025-12-25 23:52:18,997 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9225.htm: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: /faculty/ft/9225.htm (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10bbcecf0>, 'Connection to en.sem.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:52:18,997 - [69/100] Checking: LI Wei
+2025-12-25 23:52:49,003 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9201.htm: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: /faculty/ft/9201.htm (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10bbcf240>, 'Connection to en.sem.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:52:49,003 - [70/100] Checking: YANG Jiangtian
+2025-12-25 23:53:19,008 - Failed to fetch http://mece1.bjtu.edu.cn/otherweb/EnglishVer/Faculty/Lists/2-10-yangjiangtian.html: HTTPConnectionPool(host='mece1.bjtu.edu.cn', port=80): Max retries exceeded with url: /otherweb/EnglishVer/Faculty/Lists/2-10-yangjiangtian.html (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10bbcf350>, 'Connection to mece1.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:53:19,010 - [71/100] Checking: SONG Leiming
+2025-12-25 23:53:49,015 - Failed to fetch http://mece1.bjtu.edu.cn/otherweb/EnglishVer/Faculty/Lists/4-7-songleiming.html: HTTPConnectionPool(host='mece1.bjtu.edu.cn', port=80): Max retries exceeded with url: /otherweb/EnglishVer/Faculty/Lists/4-7-songleiming.html (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10bbcee00>, 'Connection to mece1.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:53:49,016 - [72/100] Checking: YAO Lijie
+2025-12-25 23:54:19,021 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9119.htm: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: /faculty/ft/9119.htm (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10bbcf790>, 'Connection to en.sem.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:54:19,022 - [73/100] Checking: LU Yanxia
+2025-12-25 23:54:19,484 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=3&tid=115: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=3&tid=115
+2025-12-25 23:54:19,485 - [74/100] Checking: LU Weizhong
+2025-12-25 23:54:49,488 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9128.htm: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: /faculty/ft/9128.htm (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10bbcf9b0>, 'Connection to en.sem.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:54:49,489 - [75/100] Checking: MA Zhong
+2025-12-25 23:55:19,493 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9139.htm: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: /faculty/ft/9139.htm (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10bbcf8a0>, 'Connection to en.sem.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:55:19,493 - [76/100] Checking: YE Shujun
+2025-12-25 23:55:49,497 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9232.htm: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: /faculty/ft/9232.htm (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10bbcf130>, 'Connection to en.sem.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:55:49,497 - [77/100] Checking: ZHANG Li
+2025-12-25 23:55:49,915 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=10&tid=30: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=10&tid=30
+2025-12-25 23:55:49,916 - [78/100] Checking: LV Xiyan
+2025-12-25 23:56:19,921 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9254.htm: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: /faculty/ft/9254.htm (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10bbcf460>, 'Connection to en.sem.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:56:19,923 - [79/100] Checking: WU Mingli
+2025-12-25 23:56:20,389 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=16&tid=84: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=16&tid=84
+2025-12-25 23:56:20,389 - [80/100] Checking: DING You
+2025-12-25 23:56:20,819 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/Lecturer/12408.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:56:20,820 - [81/100] Checking: PENG Jiying
+2025-12-25 23:56:21,338 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/12516.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:56:21,338 - [82/100] Checking: ZHANG Wensong
+2025-12-25 23:56:51,344 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9159.htm: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: /faculty/ft/9159.htm (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10caf1260>, 'Connection to en.sem.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:56:51,344 - [83/100] Checking: FAN Tieyan
+2025-12-25 23:57:21,337 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9127.htm: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: /faculty/ft/9127.htm (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10caf1040>, 'Connection to en.sem.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:57:21,338 - [84/100] Checking: LIU Lianyun
+2025-12-25 23:57:21,794 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/Lecturer/12414.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:57:21,794 - [85/100] Checking: LI Jianyong
+2025-12-25 23:57:51,794 - Failed to fetch http://mece1.bjtu.edu.cn/otherweb/EnglishVer/Faculty/Lists/1-4-lijianyong.html: HTTPConnectionPool(host='mece1.bjtu.edu.cn', port=80): Max retries exceeded with url: /otherweb/EnglishVer/Faculty/Lists/1-4-lijianyong.html (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10caf0c00>, 'Connection to mece1.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:57:51,795 - [86/100] Checking: ZHENG Xiaoqiu
+2025-12-25 23:57:52,239 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/Lecturer/12402.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:57:52,239 - [87/100] Checking: ZHANG Jianping
+2025-12-25 23:58:22,242 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9298.htm: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: /faculty/ft/9298.htm (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10bbcf570>, 'Connection to en.sem.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:58:22,251 - [88/100] Checking: MA Zheng
+2025-12-25 23:58:52,256 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9174.htm: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: /faculty/ft/9174.htm (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10bbcebe0>, 'Connection to en.sem.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:58:52,256 - [89/100] Checking: DAI Chun'Ai
+2025-12-25 23:58:52,731 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/Lecturer/12416.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:58:52,731 - [90/100] Checking: LI Weidong
+2025-12-25 23:59:22,735 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9202.htm: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: /faculty/ft/9202.htm (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10bbcf020>, 'Connection to en.sem.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:59:22,736 - [91/100] Checking: LIU Guozhong
+2025-12-25 23:59:23,233 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/12501.htm: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-12-25 23:59:23,233 - [92/100] Checking: LI Weili
+2025-12-25 23:59:23,734 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=2&tid=218: 404 Client Error: Not Found for url: http://ee.bjtu.edu.cn/english/faculty.php?dept=2&tid=218
+2025-12-25 23:59:23,734 - [93/100] Checking: TONG Bisha
+2025-12-25 23:59:53,739 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9296.htm: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: /faculty/ft/9296.htm (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x10bbcead0>, 'Connection to en.sem.bjtu.edu.cn timed out. (connect timeout=30)'))
+2025-12-25 23:59:53,739 - [94/100] Checking: TONG Qingbin
+2025-12-26 00:00:23,743 - Failed to fetch http://ee.bjtu.edu.cn/english/faculty.php?dept=3&tid=206: HTTPConnectionPool(host='ee.bjtu.edu.cn', port=80): Max retries exceeded with url: /english/faculty.php?dept=3&tid=206 (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x10bbcfbd0>: Failed to resolve 'ee.bjtu.edu.cn' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-12-26 00:00:23,743 - [95/100] Checking: SHANG Pengjian
+2025-12-26 00:00:53,749 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/phdsupervisor/12004.htm: HTTPConnectionPool(host='en.sci.njtu.edu.cn', port=80): Max retries exceeded with url: /Faculty/phdsupervisor/12004.htm (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x10bbcff00>: Failed to resolve 'en.sci.njtu.edu.cn' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-12-26 00:00:53,750 - [96/100] Checking: ZHAO Shengbian
+2025-12-26 00:01:23,754 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/12504.htm: HTTPConnectionPool(host='en.sci.njtu.edu.cn', port=80): Max retries exceeded with url: /Faculty/MasterSupervisor/12504.htm (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x10bbcfce0>: Failed to resolve 'en.sci.njtu.edu.cn' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-12-26 00:01:23,754 - [97/100] Checking: HUANG Lei
+2025-12-26 00:01:53,759 - Failed to fetch http://en.sem.bjtu.edu.cn/faculty/ft/9244.htm: HTTPConnectionPool(host='en.sem.bjtu.edu.cn', port=80): Max retries exceeded with url: /faculty/ft/9244.htm (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x10caf8050>: Failed to resolve 'en.sem.bjtu.edu.cn' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-12-26 00:01:53,759 - [98/100] Checking: QI Hongyuan
+2025-12-26 00:02:23,763 - Failed to fetch http://mece1.bjtu.edu.cn/otherweb/EnglishVer/Faculty/Lists/2-14-qihongyuan.html: HTTPConnectionPool(host='mece1.bjtu.edu.cn', port=80): Max retries exceeded with url: /otherweb/EnglishVer/Faculty/Lists/2-14-qihongyuan.html (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x10caf8270>: Failed to resolve 'mece1.bjtu.edu.cn' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-12-26 00:02:23,763 - [99/100] Checking: LI Zhengyong
+2025-12-26 00:02:53,766 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/11944.htm: HTTPConnectionPool(host='en.sci.njtu.edu.cn', port=80): Max retries exceeded with url: /Faculty/MasterSupervisor/11944.htm (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x10caf8490>: Failed to resolve 'en.sci.njtu.edu.cn' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-12-26 00:02:53,767 - [100/100] Checking: HU Yi
+2025-12-26 00:03:23,771 - Failed to fetch http://en.sci.njtu.edu.cn/Faculty/MasterSupervisor/11947.htm: HTTPConnectionPool(host='en.sci.njtu.edu.cn', port=80): Max retries exceeded with url: /Faculty/MasterSupervisor/11947.htm (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x10caf86b0>: Failed to resolve 'en.sci.njtu.edu.cn' ([Errno 8] nodename nor servname provided, or not known)"))
